@@ -5,7 +5,7 @@ import image3 from '../assets/h4hPhoto1.jpg';
 import image4 from '../assets/groupPic1.jpeg';
 import image5 from '../assets/acmAcmwPhoto.jpeg';
 import image6 from '../assets/Cybersister (1).png';
-import image7 from '../assets/Fatima Shaik.png';
+import image7 from '../assets/gingerbread.png';
 import React, { useRef } from 'react';
 
 const ADD_TO_GCAL_LINK = 'https://calendar.google.com/calendar/u/1?cid=YWNtdy5zY3VnaXJsc0BnbWFpbC5jb20';
@@ -68,8 +68,8 @@ const Home = () => {
       <div ref={eventsRef} className="upcomingeventbox">
         <h1>UPCOMING EVENT</h1>
         <div className="info">
-          <p>Fatima Shaik</p>
-          <p>Wednesday, November 18th</p>
+          <p>Gingerbread House Decorating</p>
+          <p>Wednesday, December 2nd</p>
           <p>Location: Kenna 102</p>
         </div>
         <img src={image7} alt="upcoming event" className="upcomingimage" />
